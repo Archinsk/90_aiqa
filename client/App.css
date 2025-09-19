@@ -1,4 +1,6 @@
 .app {
+  background-color: rgb(6, 0, 32);
+  position: relative;
   width: 100vw;
   height: 100vh;
   display: flex;
@@ -6,15 +8,16 @@
 }
 
 .work-zone {
-  background-color: yellowgreen;
+  /* background-color: yellowgreen; */
   flex-grow: 1;
   flex-shrink: 1;
   display: flex;
   flex-direction: column;
+  z-index: 1;
 }
 
 .upload-zone {
-  background-color: orange;
+  /* background-color: orange; */
   height: 10rem;
   padding: 1rem;
   display: flex;
